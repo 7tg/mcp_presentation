@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "notes-manager": {
+      "command": "/home/neo/Projects/mcp_presentation/venv/bin/python",
+      "args": [
+        "/home/neo/Projects/mcp_presentation/example_mcp_server.py"
+      ]
+    }
+  }
+}
